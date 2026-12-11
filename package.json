@@ -1,0 +1,50 @@
+{
+  "name": "example-basic",
+  "version": "0.0.0",
+  "description": "",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vp dev",
+    "build": "vp build",
+    "serve": "vp preview",
+    "test": "vp test",
+    "lint": "vp lint src",
+    "prepare": "panda codegen && vp config"
+  },
+  "dependencies": {
+    "@solidjs/meta": "^2.0.0",
+    "@solidjs/router": "^2.0.0",
+    "@solidjs/web": "^2.0.0",
+    "solid-js": "^2.0.0"
+  },
+  "devDependencies": {
+    "@iconify-json/lucide": "^1.2.165",
+    "@pandacss/dev": "^2.6.0",
+    "@pandacss/preset-base": "2.6.0",
+    "@pandacss/preset-panda": "2.6.0",
+    "@pandacss/vite": "^2.6.0",
+    "@solidjs/diagnostics": "^2.0.0",
+    "@solidjs/start-devtools": "^1.0.0-next.4",
+    "@solidjs/testing-library": "^1.0.0-rc.2",
+    "@solidjs/vite-plugin": "^3.0.0",
+    "@testing-library/jest-dom": "^7.0.0",
+    "@types/node": "^26.6.12",
+    "@vitest/browser-playwright": "^5.1.2",
+    "eslint-plugin-solid": "~0.20.0",
+    "filesystem-routing": "0.5.0",
+    "jsdom": "^31.0.0",
+    "typescript": "^7.0.2",
+    "unplugin-icons": "^24.0.0",
+    "vite": "catalog:",
+    "vite-plus": "catalog:",
+    "vitest": "catalog:"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.16.1",
+      "onFail": "download"
+    }
+  }
+}
