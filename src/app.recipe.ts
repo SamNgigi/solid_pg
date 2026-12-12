@@ -1,4 +1,19 @@
-import { sva } from "@/styled-system/css";
+import { css, sva } from "@/styled-system/css";
+
+export const btn = css({
+  display: "inline-flex",
+  alignItems: "center",
+  gap: "2",
+  fontSize: "md",
+  bg: "blue.500",
+  px: "6",
+  py: "2",
+  m: "4",
+  color: "white",
+  rounded: "md",
+  cursor: "pointer",
+  _hover: { bg: "blue.600" },
+});
 
 export const appStyles = sva({
   slots: ["body", "nav", "navLink", "main", "logo", "increment", "link"],
