@@ -16,7 +16,7 @@ export const btn = css({
 });
 
 export const appStyles = sva({
-  slots: ["body", "nav", "navLink", "main", "logo", "increment", "link"],
+  slots: ["body", "nav", "navLink", "main", "logo", "link"],
   base: {
     body: {
       m: "0",
@@ -47,15 +47,6 @@ export const appStyles = sva({
       mx: "auto",
       pointerEvents: "none",
       animation: "[spin 20s linear infinite]",
-    },
-    increment: {
-      display: "inline-flex",
-      alignItems: "center",
-      gap: "2",
-      fontSize: "md",
-      py: "2",
-      px: "6",
-      cursor: "pointer",
     },
     link: {
       color: "[#1d5f91]",
